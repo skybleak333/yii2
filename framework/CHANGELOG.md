@@ -4,7 +4,7 @@ Yii Framework 2 Change Log
 2.0.57 under development
 ------------------------
 
-- no changes in this release.
+- Bug #21232: Fix `yii\caching\DbCache::add()` and `set()` aborting the PostgreSQL transaction of the application when they fail (skybleak333)
 
 
 2.0.56 December 18, 2026
